@@ -1,0 +1,5 @@
+crewai==1.15.52
+yfinance==1.9.0
+ddgs==9.16.1
+streamlit==1.68.0
+python-dotenv==1.2.4
