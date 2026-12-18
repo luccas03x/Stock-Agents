@@ -83,7 +83,7 @@ OPENAI_API_KEY = "sua-chave-aqui"
 
 ## 🔧 O que eu mudei nesta revisão
 
-Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a revisar o código inteiro, encontrar e corrigir os bugs e fazer estas mudanças em relação ao código das aulas, sem mudar a tela do app:
+Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a revisar o código inteiro, encontrar e corrigir os bugs e fazer estas mudanças em relação ao código das aulas:
 
 **Libs e modelo**
 
