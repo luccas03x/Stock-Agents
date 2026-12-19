@@ -44,6 +44,16 @@ A crew roda no processo **hierárquico**: um agente gerente, criado pelo própri
 
 > As análises são geradas por IA a partir de notícias e preços públicos. Servem para estudo e não são recomendação de investimento.
 
+## 🛠️ Tecnologias
+
+- Python
+- [CrewAI](https://www.crewai.com/) (agentes, tarefas e crew)
+- OpenAI (GPT)
+- [yfinance](https://github.com/ranaroussi/yfinance) (preços do Yahoo Finance)
+- [ddgs](https://github.com/deedy5/ddgs) (busca de notícias no DuckDuckGo)
+- [Streamlit](https://streamlit.io/) e Streamlit Community Cloud
+- Jupyter Notebook
+
 ## ▶️ Como executar
 
 Precisa ter instalado o **Python 3.10 a 3.13** e ter uma chave da API da [OpenAI](https://platform.openai.com/api-keys) (o uso é cobrado pela OpenAI).
@@ -109,16 +119,6 @@ Revisei o projeto antes de publicar com a ajuda do **Claude**. Ele me ajudou a r
 - **Erros durante a análise mostravam o traceback do Python na tela.** Agora aparece uma mensagem de erro.
 - **O ticker é limpo antes da pesquisa**: `" aapl "` vira `AAPL`, e um campo só com espaços conta como vazio.
 - **Organizei o notebook** em seções com títulos e explicações, e sem a chave no código.
-
-## 🛠️ Tecnologias
-
-- Python
-- [CrewAI](https://www.crewai.com/) (agentes, tarefas e crew)
-- OpenAI (GPT)
-- [yfinance](https://github.com/ranaroussi/yfinance) (preços do Yahoo Finance)
-- [ddgs](https://github.com/deedy5/ddgs) (busca de notícias no DuckDuckGo)
-- [Streamlit](https://streamlit.io/) e Streamlit Community Cloud
-- Jupyter Notebook
 
 ## 🧠 O que eu aprendi
 
